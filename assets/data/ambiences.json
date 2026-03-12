@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "durationSeconds": 150,
+    "description": "Deep within the quiet forest, focus your mind and eliminate distractions.",
+    "chips": ["Breeze", "Woodland", "Binaural"],
+    "heroImage": "assets/images/forest.jpg",
+    "audioFile": "assets/audio/forest.mp3"
+  },
+  {
+    "id": "2",
+    "title": "Evening Calm",
+    "tag": "Calm",
+    "durationSeconds": 180,
+    "description": "Unwind as the day ends softly, wrapping you in warmth and peace.",
+    "chips": ["Warm Light", "Soft Rain", "Ambient"],
+    "heroImage": "assets/images/evening.jpg",
+    "audioFile": "assets/audio/evening.mp3"
+  },
+  {
+    "id": "3",
+    "title": "Ocean Drift",
+    "tag": "Sleep",
+    "durationSeconds": 240,
+    "description": "Let the gentle, rhythmic waves guide you into restful slumber.",
+    "chips": ["Mist", "Waves", "Deep Sleep"],
+    "heroImage": "assets/images/ocean.jpg",
+    "audioFile": "assets/audio/ocean.mp3"
+  },
+  {
+    "id": "4",
+    "title": "Morning Clear",
+    "tag": "Reset",
+    "durationSeconds": 120,
+    "description": "A swift, refreshing reset to bring clarity back to your day.",
+    "chips": ["Breeze", "Birds", "Bright"],
+    "heroImage": "assets/images/morning.jpg",
+    "audioFile": "assets/audio/morning.mp3"
+  },
+  {
+    "id": "5",
+    "title": "Library Silence",
+    "tag": "Focus",
+    "durationSeconds": 180,
+    "description": "The subtle hum of productivity in long, quiet halls.",
+    "chips": ["Pages", "White Noise", "Binaural"],
+    "heroImage": "assets/images/library.jpg",
+    "audioFile": "assets/audio/library.mp3"
+  },
+  {
+    "id": "6",
+    "title": "Rainy Window",
+    "tag": "Calm",
+    "durationSeconds": 200,
+    "description": "Cozy up as soft raindrops gently patter against the glass.",
+    "chips": ["Soft Rain", "Thunder", "Cozy"],
+    "heroImage": "assets/images/rain.jpg",
+    "audioFile": "assets/audio/rain.mp3"
+  }
+]

@@ -1,0 +1,86 @@
+Analyzing Arvyax_assignment...                                  
+
+warning - Unused import: 'package:flutter/material.dart' - lib\core\routing\app_router.dart:1:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\data\repositories\ambience_repository.dart:14:7 - avoid_print
+  error - The function 'StateNotifierProvider' isn't defined - lib\data\repositories\journal_repository.dart:28:32 - undefined_function
+  error - Classes can only extend other classes - lib\data\repositories\journal_repository.dart:33:31 - extends_non_class
+  error - Too many positional arguments: 0 expected, but 1 found - lib\data\repositories\journal_repository.dart:36:45 - extra_positional_arguments
+  error - Undefined name 'state' - lib\data\repositories\journal_repository.dart:40:5 - undefined_identifier
+  error - Undefined name 'state' - lib\data\repositories\journal_repository.dart:45:5 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ambience\ambience_details_screen.dart:57:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ambience\ambience_details_screen.dart:72:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ambience\ambience_details_screen.dart:100:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\ambience\ambience_details_screen.dart:150:59 - deprecated_member_use
+  error - Classes can only extend other classes - lib\features\ambience\home_controller.dart:21:28 - extends_non_class
+  error - Too many positional arguments: 0 expected, but 1 found - lib\features\ambience\home_controller.dart:22:26 - extra_positional_arguments
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:25:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:25:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:29:9 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:30:7 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:30:15 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:32:7 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:32:15 - undefined_identifier
+  error - Undefined name 'state' - lib\features\ambience\home_controller.dart:37:5 - undefined_identifier
+  error - The function 'StateNotifierProvider' isn't defined - lib\features\ambience\home_controller.dart:41:27 - undefined_function
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\journal_history_screen.dart:37:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\journal_history_screen.dart:59:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\journal_history_screen.dart:106:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\journal_history_screen.dart:135:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\journal_history_screen.dart:157:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\journal_history_screen.dart:182:71 - deprecated_member_use
+   info - The imported package 'uuid' isn't a dependency of the importing package - lib\features\journal\reflection_screen.dart:4:8 - depend_on_referenced_packages
+warning - The operand can't be 'null', so the condition is always 'false' - lib\features\journal\reflection_screen.dart:79:26 - unnecessary_null_comparison
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\reflection_screen.dart:123:91 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\reflection_screen.dart:156:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\journal\reflection_screen.dart:166:88 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\player\breathing_gradient.dart:65:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\player\breathing_gradient.dart:66:30 - deprecated_member_use
+  error - Target of URI doesn't exist: 'package:just_audio/package:just_audio.dart' - lib\features\player\player_controller.dart:3:8 - uri_does_not_exist
+  error - Classes can only extend other classes - lib\features\player\player_controller.dart:39:30 - extends_non_class
+  error - Undefined class 'AudioPlayer' - lib\features\player\player_controller.dart:41:9 - undefined_class
+  error - The method 'AudioPlayer' isn't defined for the type 'PlayerNotifier' - lib\features\player\player_controller.dart:41:36 - undefined_method
+  error - Too many positional arguments: 0 expected, but 1 found - lib\features\player\player_controller.dart:44:44 - extra_positional_arguments
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:52:7 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:52:15 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:64:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:64:13 - undefined_identifier
+  error - Undefined name 'LoopMode' - lib\features\player\player_controller.dart:74:38 - undefined_identifier
+   info - Don't invoke 'print' in production code - lib\features\player\player_controller.dart:77:7 - avoid_print
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:85:9 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:85:43 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:88:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:88:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:96:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:96:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:101:9 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:111:11 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:112:9 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:112:17 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:112:50 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:121:9 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:122:33 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:123:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:123:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:123:46 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:131:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:138:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:138:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:142:9 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:145:29 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:146:29 - undefined_identifier
+  error - Undefined name 'state' - lib\features\player\player_controller.dart:147:22 - undefined_identifier
+warning - The method doesn't override an inherited method - lib\features\player\player_controller.dart:154:8 - override_on_non_overriding_member
+  error - The method 'dispose' isn't defined in a superclass of 'PlayerNotifier' - lib\features\player\player_controller.dart:157:11 - undefined_super_member
+  error - The function 'StateNotifierProvider' isn't defined - lib\features\player\player_controller.dart:161:24 - undefined_function
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\player\session_player_screen.dart:157:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\player\session_player_screen.dart:163:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\player\session_player_screen.dart:193:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\player\session_player_screen.dart:223:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\ambience_card.dart:32:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\ambience_card.dart:49:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\ambience_card.dart:73:53 - deprecated_member_use
+warning - The operand can't be 'null', so the condition is always 'false' - lib\shared\widgets\mini_player.dart:27:22 - unnecessary_null_comparison
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\mini_player.dart:42:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\mini_player.dart:105:55 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
